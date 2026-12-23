@@ -52,8 +52,6 @@ I used `songs[count - 1]` to get the previous song. That expression always selec
 
 ## 4. AI use
 
-## 4. AI Usage
-
 I used AI to understand the assignment requirements,
 get code examples, identify mistakes in my code and receive
 suggestions on how to fix them. It also helped me understand
