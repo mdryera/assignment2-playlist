@@ -29,14 +29,14 @@ public class Artist {
     public int getDebutYear() {
         return debutYear;
     }
-    public boolean isActive(int year) {
+    public boolean isActiveIn(int year) {
         return debutYear != 0 && year >= debutYear;
     }
 
     @Override
     public String toString() {
         if(debutYear == 0) {
-            return name + " (" + genre + ") ";
+            return name + " (" + genre + ")";
         }
         return name + " (" + genre + ", since " + debutYear + ")";
     }
