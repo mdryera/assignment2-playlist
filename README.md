@@ -52,8 +52,8 @@ I used `songs[count - 1]` to get the previous song. That expression always selec
 
 ## 4. AI use
 
-I used ChatGPT Subscription to understand the assignment requirements,
-get code examples, identify mistakes in my code and receive
-suggestions on how to fix them. It also helped me understand
-object relationships, prepare the UML diagram and improve
-the English and formatting of this README.
+I used ChatGPT to understand the assignment requirements,
+get code examples for Artist, Song, Playlist, Main and LabTests,
+find mistakes in my code and understand how to fix them.
+It also helped me understand object relationships, prepare
+the UML diagram, and check my English.
