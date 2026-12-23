@@ -5,7 +5,7 @@ public class Artist {
 
     public Artist(String name, String genre, int debutYear) {
         if (name == null || name.isBlank()) {
-            this.name = "unknown artist";
+            this.name = "Unknown artist";
         } else  {
             this.name = name;
         }
@@ -14,7 +14,7 @@ public class Artist {
         } else  {
             this.genre = genre;
         }
-        if (debutYear >=1900 || debutYear <= 2026) {
+        if (debutYear >=1900 && debutYear <= 2026) {
             this.debutYear = debutYear;
         } else   {
             this.debutYear = 0;
